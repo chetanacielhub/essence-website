@@ -147,8 +147,8 @@ export const mockAnnouncements: Announcement[] = [
   {
     id: 'ann-1',
     title: 'Registration Officially Open Across Maharashtra Colleges',
-    summary: 'Assemble your team of 2–4 members and register before 26 November.',
-    body: 'Chetana’s R. K. Institute of Management & Research, Institute of Management & Research and Chetana H.S College announce ESSENCE — From Ideas to Impact. Teams of 2–4 members can register before 26 November with a ₹500 per team fee to compete for the ₹1.5 Lakh Grand Fund Pool.',
+    summary: 'Assemble your team of 2–4 members and register before 5 December.',
+    body: 'Chetana’s R. K. Institute of Management & Research, Institute of Management & Research and Chetana H.S College announce ESSENCE — From Ideas to Impact. Teams of 2–4 members can register before 5 December with a ₹500 per team fee to compete for the ₹1.5 Lakh Grand Fund Pool.',
     category: 'general',
     audience: 'all',
     publishedAt: '2026-10-20T09:00:00Z',
@@ -157,9 +157,9 @@ export const mockAnnouncements: Announcement[] = [
   },
   {
     id: 'ann-2',
-    title: 'Bootcamp Scheduled for 28 November',
+    title: 'Bootcamp Scheduled for 12 December',
     summary: 'Find the right problem with design thinking, problem validation, and market research.',
-    body: 'All registered teams are invited to the intensive Bootcamp on 28 November covering design thinking, problem validation, market research, and business model basics before heading into the Build & Refine phase.',
+    body: 'All registered teams are invited to the intensive Bootcamp on 12 December covering design thinking, problem validation, market research, and business model basics before heading into the Build & Refine phase.',
     category: 'event',
     audience: 'all',
     publishedAt: '2026-10-22T14:30:00Z',

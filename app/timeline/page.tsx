@@ -7,7 +7,7 @@ import { competitionStages, siteConfig } from '@/config/site';
 export const metadata: Metadata = {
   title: 'Official Timeline · ESSENCE',
   description:
-    'Key milestones, schedule, and dates for ESSENCE: Register by 26 November, Bootcamp 28 November, Grand Finale 21–22 December.',
+    `Key milestones, schedule, and dates for ESSENCE: Register by ${siteConfig.registrationDetails.lastDate}, Bootcamp ${siteConfig.registrationDetails.bootcampDate}, Grand Finale ${siteConfig.registrationDetails.mainEventDate}.`,
 };
 
 export default function TimelinePage() {
@@ -101,7 +101,7 @@ export default function TimelinePage() {
             href="/register"
             className="px-6 py-3 rounded-lg text-xs font-bold text-[#041126] bg-[#D4AF5A] hover:bg-[#F0D99A] transition-colors shrink-0 shadow"
           >
-            Register by 26 November
+            Register by {siteConfig.registrationDetails.lastDate}
           </Link>
         </div>
       </div>

@@ -86,7 +86,7 @@ export default function RegisterPage() {
           <div className="p-4 rounded-xl bg-[#071A36]/80 border border-[#18335D] space-y-1">
             <Calendar className="w-5 h-5 text-[#D4AF5A] mx-auto mb-1" />
             <div className="text-[10px] uppercase font-bold text-[#68758A] tracking-wider">Last Date</div>
-            <div className="text-xs sm:text-sm font-semibold text-[#F7F4EC]">26 November</div>
+            <div className="text-xs sm:text-sm font-semibold text-[#F7F4EC]">{siteConfig.registrationDetails.lastDate}</div>
           </div>
 
           <div className="p-4 rounded-xl bg-[#071A36]/80 border border-[#18335D] space-y-1">

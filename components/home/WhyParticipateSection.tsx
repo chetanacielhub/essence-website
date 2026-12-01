@@ -122,7 +122,7 @@ export default function WhyParticipateSection() {
               href="/register"
               className="inline-flex items-center gap-2 px-6 py-2.5 rounded-lg text-xs font-bold text-[#041126] bg-gradient-to-r from-[#F0D99A] via-[#D4AF5A] to-[#B8923F] hover:opacity-95 shadow transition-all"
             >
-              <span>Register by 26 November</span>
+              <span>Register by {siteConfig.registrationDetails.lastDate}</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>

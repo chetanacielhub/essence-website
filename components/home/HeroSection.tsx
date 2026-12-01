@@ -77,11 +77,11 @@ export default function HeroSection() {
           </div>
           <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#0A1E3D] border border-[#18335D]">
             <Calendar className="w-3.5 h-3.5 text-[#D4AF5A]" />
-            <span>Last Date: <strong>26 November</strong></span>
+            <span>Last Date: <strong>{siteConfig.registrationDetails.lastDate}</strong></span>
           </div>
           <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#0A1E3D] border border-[#18335D]">
             <Clock className="w-3.5 h-3.5 text-[#D4AF5A]" />
-            <span>Bootcamp: <strong>28 November</strong></span>
+            <span>Bootcamp: <strong>{siteConfig.registrationDetails.bootcampDate}</strong></span>
           </div>
           <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#0A1E3D] border border-[#18335D]">
             <Award className="w-3.5 h-3.5 text-[#D4AF5A]" />

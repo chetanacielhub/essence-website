@@ -108,7 +108,7 @@ export default function JourneySection() {
             className="inline-flex items-center gap-2 px-8 py-3.5 rounded-lg text-xs sm:text-sm font-bold text-[#041126] bg-gradient-to-r from-[#F0D99A] via-[#D4AF5A] to-[#B8923F] hover:opacity-95 shadow-lg shadow-[#D4AF5A]/20 transition-all"
           >
             <Sparkles className="w-4 h-4" />
-            <span>Register Your Team Before 26 November</span>
+            <span>Register Your Team Before {siteConfig.registrationDetails.lastDate}</span>
             <ArrowRight className="w-4 h-4" />
           </Link>
         </div>
